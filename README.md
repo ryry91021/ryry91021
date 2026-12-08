@@ -53,9 +53,9 @@ architecture, quantitative finance, and scalable infrastructure.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ryry91021&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](./profile/stats.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ryry91021&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
 
 </div>
 

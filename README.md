@@ -8,6 +8,19 @@ Full-Stack Development • Software Architecture • DevOps
 
 </div>
 
+## Contact Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ryan-davis-swe/">
+  <img src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"/>
+</a>
+<a href="mailto:ryan.davis2904@gmail.com">
+  <img src="https://img.shields.io/badge/Email-21262D?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email"/>
+</a>
+
+</div>
+
 ## About Me
 
 I am a software engineer pursuing a Master of Engineering

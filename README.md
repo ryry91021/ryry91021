@@ -1,16 +1,62 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**ryry91021/ryry91021** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Ryan%20Davis&fontSize=48&fontColor=ffffff)
 
-Here are some ideas to get you started:
+### Software Engineer | Systems Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Full-Stack Development • Software Architecture • DevOps
+
+</div>
+
+## About Me
+
+I am a software engineer pursuing a Master of Engineering
+in Systems Analytics at Stevens Institute of Technology.
+My interests include backend development, software
+architecture, quantitative finance, and scalable infrastructure.
+
+- B.E. in Software Engineering
+- M.Eng. in Systems Analytics — In Progress
+- Software development, financial modeling, and systems engineering
+
+## Technical Stack
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=python,ts,js,java,cpp)
+
+**Frameworks & Databases**
+
+![Frameworks](https://skillicons.dev/icons?i=react,nodejs,fastapi,postgres)
+
+**Infrastructure & Development Tools**
+
+![Tools](https://skillicons.dev/icons?i=docker,linux,git,github,githubactions)
+
+## Featured Projects
+
+| Project | Repository |
+|---|---|
+| FindIt | [View Repository](https://github.com/ryry91021/FindIt) |
+| ShotIQ | [View Repository](https://github.com/ryry91021/ShotIQ) |
+| Orchestrart | [View Repository](https://github.com/ryry91021/Orchestrart) |
+| System Integration Risk | [View Repository](https://github.com/ryry91021/system-integration-risk) |
+
+## Current Engineering Work
+
+- Black-Litterman portfolio optimization
+- Value-at-Risk modeling and financial analytics
+- REST API development
+- Docker-based deployment and robust CI/CD infrastructure
+
+## GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ryry91021&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ryry91021&layout=compact&theme=github_dark&hide_border=true)
+
+</div>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer)

@@ -19,6 +19,10 @@ Full-Stack Development • Software Architecture • DevOps
   <img src="https://img.shields.io/badge/Email-21262D?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email"/>
 </a>
 
+
+[![Strava](https://img.shields.io/badge/Strava-FC4C02?style=for-the-badge&logo=strava&logoColor=white)](https://www.strava.com/athletes/136027178)
+
+
 </div>
 
 ## About Me

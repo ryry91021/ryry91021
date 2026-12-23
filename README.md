@@ -56,7 +56,7 @@ architecture, quantitative finance, and scalable infrastructure.
 |---|---|
 | FindIt | [View Repository](https://github.com/ryry91021/FindIt) |
 | ShotIQ | [View Repository](https://github.com/ryry91021/ShotIQ) |
-| Orchestrart | [View Repository](https://github.com/ryry91021/Orchestrart) |
+| mouse-pinch | [View Repository](https://github.com/ryry91021/mouse-pinch) |
 | System Design Integration Risk | [View Repository](https://github.com/ryry91021/system-integration-risk) |
 
 ## Current Engineering Work
